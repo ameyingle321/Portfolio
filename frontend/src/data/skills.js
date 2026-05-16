@@ -1,0 +1,30 @@
+export const skills = {
+  frontend: [
+    { name: "React.js", icon: "⚛️" },
+    { name: "JavaScript", icon: "📜" },
+    { name: "HTML5", icon: "📄" },
+    { name: "CSS3", icon: "🎯" },
+    { name: "Responsive Web Design", icon: "📱" },
+    { name: "UI/UX Design", icon: "🎨" },
+    { name: "Vite", icon: "⚡" },
+    { name: "Figma", icon: "✏️" },
+    { name: "Canva", icon: "🖼️" },
+  ],
+  backend: [
+    { name: "Python", icon: "🐍" },
+    { name: "Node.js", icon: "🟢" },
+    { name: "MongoDB", icon: "🍃" },
+    { name: "Supabase", icon: "🔥" },
+    { name: "SQL", icon: "📊" },
+  ],
+  tools: [
+    { name: "Git & GitHub", icon: "📦" },
+    { name: "Vercel", icon: "▲" },
+    { name: "Netlify", icon: "🌐" },
+    { name: "Render", icon: "🚀" },
+    { name: "Antigravity", icon: "🤖" },
+    { name: "OpenCode", icon: "💻" },
+    { name: "NumPy", icon: "🔢" },
+    { name: "Pandas", icon: "📈" },
+  ],
+};

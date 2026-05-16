@@ -1,0 +1,38 @@
+export const projects = [
+  {
+    id: 1,
+    title: "Portfolio Website",
+    description: "Designed and developed a modern personal portfolio website showcasing projects, skills, and deployment experience with responsive UI and smooth user experience.",
+    tech: ["React", "Vite", "Tailwind CSS", "Framer Motion"],
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+    liveUrl: "#",
+    githubUrl: "https://github.com/ameyingle321",
+  },
+  {
+    id: 2,
+    title: "Lost & Found Web Application",
+    description: "Full-stack web application to help users report and recover lost items efficiently. Implemented user-friendly UI, database integration, and authentication features for secure item management.",
+    tech: ["React", "Node.js", "MongoDB", "Supabase", "Authentication"],
+    image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&q=80",
+    liveUrl: "https://github.com/ameyingle321/Lost-and-Found",
+    githubUrl: "https://github.com/ameyingle321/Lost-and-Found",
+  },
+  {
+    id: 3,
+    title: "Wallpaper Download Website",
+    description: "Built a responsive wallpaper platform with optimized image browsing and clean UI for an enhanced user experience.",
+    tech: ["React", "CSS3", "Responsive Design", "UI/UX"],
+    image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&q=80",
+    liveUrl: "https://github.com/ameyingle321/Pixingle",
+    githubUrl: "https://github.com/ameyingle321/Pixingle",
+  },
+  {
+    id: 4,
+    title: "Expense Tracker Application",
+    description: "Created a finance management application featuring expense tracking, budgeting functionality, and data visualization for personal finance management.",
+    tech: ["React", "Node.js", "MongoDB", "Chart.js", "Authentication"],
+    image: "https://images.unsplash.com/photo-1592210454359-9043f067919b?w=800&q=80",
+    liveUrl: "https://github.com/ameyingle321/Inglix-Expenses",
+    githubUrl: "https://github.com/ameyingle321/Inglix-Expenses",
+  },
+];
