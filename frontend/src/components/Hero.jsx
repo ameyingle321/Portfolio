@@ -126,12 +126,6 @@ const Hero = () => {
           }}>
             View My Work
           </Button>
-          <Button variant="secondary" href="#contact" onClick={(e) => {
-            e.preventDefault();
-            document.querySelector("#contact")?.scrollIntoView({ behavior: "smooth" });
-          }}>
-            Get In Touch
-          </Button>
         </motion.div>
 
         {/* Scroll Indicator */}
